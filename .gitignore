@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# dependencies / caches
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.expo/
+
+# supabase local
+supabase/.temp/
+supabase/.branches/
+
+# os / editor
+.DS_Store
+Thumbs.db
